@@ -1,149 +1,275 @@
 [
     {
-        "Subject": "God the Preserver of Man",
-        "Date": "December 7, 2026",
-        "Quote": "The Father in secret is unseen to the physical senses, but He knows all things and rewards according to motives, not according to speech. To enter into the heart of prayer, the door of the erring senses must be closed. Lips must be mute and materialism silent, that man may have audience with Spirit, the divine Principle, Love, which destroys all error.",
-        "Source": "Science and Health with Key to the Scriptures",
-        "Verse": "15:7"
-    },
-    {
-        "Subject": "God the Preserver of Man",
-        "Date": "December 8, 2026",
-        "Quote": "Let us rid ourselves of the belief that man is separated from God, and obey only the divine Principle, Life and Love. Here is the great point of departure for all true spiritual growth.",
-        "Source": "Science and Health with Key to the Scriptures",
-        "Verse": "91:5"
-    },
-    {
-        "Subject": "God the Preserver of Man",
-        "Date": "December 9, 2026",
-        "Quote": "The Lord is thy keeper: the Lord is thy shade upon thy right hand.",
-        "Source": "Psalms",
-        "Verse": "121:5"
-    },
-    {
-        "Subject": "God the Preserver of Man",
-        "Date": "December 10, 2026",
-        "Quote": "Serve the Lord with gladness: come before his presence with singing.",
-        "Source": "Psalms",
-        "Verse": "100:2"
-    },
-    {
-        "Subject": "God the Preserver of Man",
-        "Date": "December 11, 2026",
-        "Quote": "In the following Psalm one word shows, though faintly, the light which Christian Science throws on the Scriptures by substituting for the corporeal sense, the incorporeal or spiritual sense of Deity: —",
-        "Source": "Science and Health with Key to the Scriptures",
-        "Verse": "577:32–18"
-    },
-    {
-        "Subject": "God the Preserver of Man",
-        "Date": "December 12, 2026",
-        "Quote": "Behold, he that keepeth Israel shall neither slumber nor sleep.",
-        "Source": "Psalms",
-        "Verse": "121:4"
-    },
-    {
-        "Subject": "God the Preserver of Man",
-        "Date": "December 13, 2026",
-        "Quote": "Wherefore she said unto Abraham, Cast out this bondwoman and her son: for the son of this bondwoman shall not be heir with my son, even with Isaac.",
-        "Source": "Genesis",
-        "Verse": "21:10"
-    },
-    {
-        "Subject": "Is the Universe, Including Man, Evolved by Atomic Force?",
-        "Date": "December 14, 2026",
-        "Quote": "The Lord by wisdom hath founded the earth; by understanding hath he established the heavens.",
-        "Source": "Proverbs",
-        "Verse": "3:19"
-    },
-    {
-        "Subject": "Is the Universe, Including Man, Evolved by Atomic Force?",
-        "Date": "December 15, 2026",
-        "Quote": "Great is the Lord, and greatly to be praised; and his greatness is unsearchable.",
-        "Source": "Psalms",
-        "Verse": "145:3"
-    },
-    {
-        "Subject": "Is the Universe, Including Man, Evolved by Atomic Force?",
-        "Date": "December 16, 2026",
-        "Quote": "The Science of Mind denies the error of sensation in matter, and heals with Truth. Medical science treats disease as though disease were real, therefore right, and attempts to heal it with matter.",
-        "Source": "Science and Health with Key to the Scriptures",
-        "Verse": "318:22–25"
-    },
-    {
-        "Subject": "Is the Universe, Including Man, Evolved by Atomic Force?",
-        "Date": "December 17, 2026",
-        "Quote": "The universe, like man, is to be interpreted by Science from its divine Principle, God, and then it can be understood; but when explained on the basis of physical sense and represented as subject to growth, maturity, and decay, the universe, like man, is, and must continue to be, an enigma.",
-        "Source": "Science and Health with Key to the Scriptures",
-        "Verse": "124:14–24"
-    },
-    {
-        "Subject": "Is the Universe, Including Man, Evolved by Atomic Force?",
-        "Date": "December 18, 2026",
-        "Quote": "I am God, and there is none else;",
-        "Source": "Isaiah",
-        "Verse": "46:9 I am (to ;)"
-    },
-    {
-        "Subject": "Is the Universe, Including Man, Evolved by Atomic Force?",
-        "Date": "December 19, 2026",
-        "Quote": "And he took six hundred chosen chariots, and all the chariots of Egypt, and captains over every one of them.",
-        "Source": "Exodus",
-        "Verse": "14:7"
-    },
-    {
-        "Subject": "Is the Universe, Including Man, Evolved by Atomic Force?",
-        "Date": "December 20, 2026",
-        "Quote": "the Lord is the true God, he is the living God, and an everlasting king:",
-        "Source": "Jeremiah",
-        "Verse": "10:10 the (to :)"
-    },
-    {
-        "Subject": "Christian Science",
-        "Date": "December 21, 2026",
-        "Quote": "And it came to pass, that, as the people pressed upon him to hear the word of God, he stood by the lake of Gennesaret,",
-        "Source": "Luke",
-        "Verse": "5:1"
-    },
-    {
-        "Subject": "Christian Science",
-        "Date": "December 22, 2026",
-        "Quote": "And it came to pass afterward, that he went throughout every city and village, preaching and shewing the glad tidings of the kingdom of God: and the twelve were with him,",
-        "Source": "Luke",
-        "Verse": "8:1"
-    },
-    {
-        "Subject": "Christian Science",
-        "Date": "December 23, 2026",
-        "Quote": "When Simon Peter saw it, he fell down at Jesus’ knees, saying, Depart from me; for I am a sinful man, O Lord.",
-        "Source": "Luke",
-        "Verse": "5:8"
-    },
-    {
-        "Subject": "Christian Science",
-        "Date": "December 24, 2026",
-        "Quote": "This city is wholly spiritual, as its four sides indicate.",
-        "Source": "Science and Health with Key to the Scriptures",
-        "Verse": "575:20"
-    },
-    {
         "Subject": "Christian Science",
         "Date": "December 25, 2026",
-        "Quote": "And I heard a great voice out of heaven saying, Behold, the tabernacle of God is with men, and he will dwell with them, and they shall be his people, and God himself shall be with them, and be their God.",
-        "Source": "Revelation",
-        "Verse": "21:3"
+        "Quote": "The vital part, the heart and soul of Christian Science, is Love.",
+        "Source": "Science and Health with Key to the Scriptures",
+        "Verse": "113:5–6"
     },
     {
         "Subject": "Christian Science",
         "Date": "December 26, 2026",
-        "Quote": "Thy faith hath saved thee; go in peace.",
-        "Source": "Luke",
-        "Verse": "7:50 Thy"
+        "Quote": "For God, who commanded the light to shine out of darkness, hath shined in our hearts, to give the light of the knowledge of the glory of God in the face of Jesus Christ.",
+        "Source": "II Corinthians",
+        "Verse": "4:6"
     },
     {
         "Subject": "Christian Science",
         "Date": "December 27, 2026",
-        "Quote": "If the Scientist reaches his healing work will be accomplished at one visit, and the disease will vanish into its native nothingness like dew before the morning sunshine.",
+        "Quote": "Christian Science and Christianity are one.",
         "Source": "Science and Health with Key to the Scriptures",
-        "Verse": "365:15–19"
+        "Verse": "372:17–18"
+    },
+    {
+        "Subject": "God",
+        "Date": "December 28, 2026",
+        "Quote": "...Blessed be God",
+        "Source": "Psalms",
+        "Verse": "68:35 Blessed"
+    },
+    {
+        "Subject": "God",
+        "Date": "December 29, 2026",
+        "Quote": "the goodness of God endureth continually.",
+        "Source": "Psalms",
+        "Verse": "52:1 the"
+    },
+    {
+        "Subject": "God",
+        "Date": "December 30, 2026",
+        "Quote": "God is infinite, therefore ever present, and there is no other power nor presence.",
+        "Source": "Science and Health with Key to the Scriptures",
+        "Verse": "471:18–19"
+    },
+    {
+        "Subject": "God",
+        "Date": "December 31, 2026",
+        "Quote": "Thine, O Lord, is the greatness, and the power, and the glory, and the victory, and the majesty: for all that is in the heaven and in the earth is thine; thine is the kingdom, O Lord, and thou art exalted as head above all.",
+        "Source": "I Chronicles",
+        "Verse": "29:11"
+    },
+    {
+        "Subject": "God",
+        "Date": "January 1, 2027",
+        "Quote": "God. The great I am; the all-knowing, all-seeing, all-acting, all-wise, all-loving, and eternal; Principle; Mind; Soul; Spirit; Life; Truth; Love; all substance; intelligence.",
+        "Source": "Science and Health with Key to the Scriptures",
+        "Verse": "587:5"
+    },
+    {
+        "Subject": "God",
+        "Date": "January 2, 2027",
+        "Quote": "Mind is the source of all movement, and there is no inertia to retard or check its perpetual and harmonious action. Mind is the same Life, Love, and wisdom “yesterday, and to-day, and forever.”",
+        "Source": "Science and Health with Key to the Scriptures",
+        "Verse": "283:4–7"
+    },
+    {
+        "Subject": "God",
+        "Date": "January 3, 2027",
+        "Quote": "God is my strength and power: And he maketh my way perfect.",
+        "Source": "II Samuel",
+        "Verse": "22:33"
+    },
+    {
+        "Subject": "Sacrament",
+        "Date": "January 4, 2027",
+        "Quote": "Dost thou “love the Lord thy God with all thy heart, and with all thy soul, and with all thy mind”?",
+        "Source": "Science and Health with Key to the Scriptures",
+        "Verse": "9:17–18"
+    },
+    {
+        "Subject": "Sacrament",
+        "Date": "January 5, 2027",
+        "Quote": "the law was given by Moses, but grace and truth came by Jesus Christ.",
+        "Source": "John",
+        "Verse": "1:17 the"
+    },
+    {
+        "Subject": "Sacrament",
+        "Date": "January 6, 2027",
+        "Quote": "pray one for another, that ye may be healed. The effectual fervent prayer of a righteous man availeth much.",
+        "Source": "James",
+        "Verse": "5:16 pray"
+    },
+    {
+        "Subject": "Sacrament",
+        "Date": "January 7, 2027",
+        "Quote": "Jesus saith unto them, Come and dine. And none of the disciples durst ask him, Who art thou? knowing that it was the Lord. ",
+        "Source": "John",
+        "Verse": "21:12"
+    },
+    {
+        "Subject": "Sacrament",
+        "Date": "January 8, 2027",
+        "Quote": "We know that a desire for holiness is requisite in order to gain holiness; but if we desire holiness above all else, we shall sacrifice everything for it. We must be willing to do this, that we may walk securely in the only practical road to holiness.",
+        "Source": "Science and Health with Key to the Scriptures",
+        "Verse": "11:22–27"
+    },
+    {
+        "Subject": "Sacrament",
+        "Date": "January 9, 2027",
+        "Quote": "it is God which worketh in you both to will and to do of his good pleasure.",
+        "Source": "Philippians",
+        "Verse": "2:13 it"
+    },
+    {
+        "Subject": "Sacrament",
+        "Date": "January 10, 2027",
+        "Quote": "The divine must overcome the human at every point. The Science Jesus taught and lived must triumph over all material beliefs about life, substance, and intelligence, and the multitudinous errors growing from such beliefs.",
+        "Source": "Science and Health with Key to the Scriptures",
+        "Verse": "43:27"
+    },
+    {
+        "Subject": "Life",
+        "Date": "January 11, 2027",
+        "Quote": "the gift of God is eternal life through Jesus Christ our Lord.",
+        "Source": "Romans",
+        "Verse": "6:23 the gift"
+    },
+    {
+        "Subject": "Life",
+        "Date": "January 12, 2027",
+        "Quote": "How excellent is thy lovingkindness, O God! therefore the children of men put their trust under the shadow of thy wings. and thou shalt make them drink of the river of thy pleasures. For with thee is the fountain of life:",
+        "Source": "Psalms",
+        "Verse": "36:7, 8 and, 9 (to :)"
+    },
+    {
+        "Subject": "Life",
+        "Date": "January 13, 2027",
+        "Quote": "Life is without beginning and without end",
+        "Source": "Science and Health with Key to the Scriptures",
+        "Verse": "468:27 (only)"
+    },
+    {
+        "Subject": "Life",
+        "Date": "January 14, 2027",
+        "Quote": "Thy throne, O God, is for ever and ever: the sceptre of thy kingdom is a right sceptre.",
+        "Source": "Psalms",
+        "Verse": "45:6"
+    },
+    {
+        "Subject": "Life",
+        "Date": "January 15, 2027",
+        "Quote": "Life is, always has been, and ever will be independent of matter; for Life is God, and man is the idea of God, not formed materially but spiritually, and not subject to decay and dust.",
+        "Source": "Science and Health with Key to the Scriptures",
+        "Verse": "200:9–13"
+    },
+    {
+        "Subject": "Life",
+        "Date": "January 16, 2027",
+        "Quote": "God is the infinite, and infinity never began, will never end, and includes nothing unlike God.",
+        "Source": "Science and Health with Key to the Scriptures",
+        "Verse": "249:14–16"
+    },
+    {
+        "Subject": "Life",
+        "Date": "January 17, 2027",
+        "Quote": "beloved, be not ignorant of this one thing, that one day is with the Lord as a thousand years, and a thousand years as one day.",
+        "Source": "II Peter",
+        "Verse": "3:8 beloved"
+    },
+    {
+        "Subject": "Truth",
+        "Date": "January 18, 2027",
+        "Quote": "",
+        "Source": "",
+        "Verse": ""
+    },
+    {
+        "Subject": "Truth",
+        "Date": "January 19, 2027",
+        "Quote": "",
+        "Source": "",
+        "Verse": ""
+    },
+    {
+        "Subject": "Truth",
+        "Date": "January 20, 2027",
+        "Quote": "",
+        "Source": "",
+        "Verse": ""
+    },
+    {
+        "Subject": "Truth",
+        "Date": "January 21, 2027",
+        "Quote": "",
+        "Source": "",
+        "Verse": ""
+    },
+    {
+        "Subject": "Truth",
+        "Date": "January 22, 2027",
+        "Quote": "",
+        "Source": "",
+        "Verse": ""
+    },
+    {
+        "Subject": "Truth",
+        "Date": "January 23, 2027",
+        "Quote": "",
+        "Source": "",
+        "Verse": ""
+    },
+    {
+        "Subject": "Truth",
+        "Date": "January 24, 2027",
+        "Quote": "",
+        "Source": "",
+        "Verse": ""
+    },
+    {
+        "Subject": "Love",
+        "Date": "January 25, 2027",
+        "Quote": "",
+        "Source": "",
+        "Verse": ""
+    },
+        {
+        "Subject": "Love",
+        "Date": "January 26, 2027",
+        "Quote": "",
+        "Source": "",
+        "Verse": ""
+    },
+        {
+        "Subject": "Love",
+        "Date": "January 27, 2027",
+        "Quote": "",
+        "Source": "",
+        "Verse": ""
+    },
+        {
+        "Subject": "Love",
+        "Date": "January 28, 2027",
+        "Quote": "",
+        "Source": "",
+        "Verse": ""
+    },
+        {
+        "Subject": "Love",
+        "Date": "January 29, 2027",
+        "Quote": "",
+        "Source": "",
+        "Verse": ""
+    },
+    {
+        "Subject": "Love",
+        "Date": "January 30, 2027",
+        "Quote": "",
+        "Source": "",
+        "Verse": ""
+    },
+    {
+        "Subject": "Love",
+        "Date": "January 31, 2027",
+        "Quote": "",
+        "Source": "",
+        "Verse": ""
+    },
+    {
+        "Subject": "",
+        "Date": "February , 2027",
+        "Quote": "",
+        "Source": "",
+        "Verse": ""
     }
 ]
